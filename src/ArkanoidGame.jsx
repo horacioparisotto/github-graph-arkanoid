@@ -2,7 +2,6 @@ import React, { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 
 const WIN_VIDEO_ID = 'sqOgyNfHl1U';
-const WIN_VIDEO_START = 15; // seconds: skips the spoken introduction, so it opens on the poem
 const POWERUP_TYPES = [
   'expand', 'multiball', 'laser', 'shield', 'triplepaddle',
   'pin', 'gravity', 'pipeline', 'revert', 'amend',
@@ -2935,7 +2934,7 @@ const ArkanoidGame = ({ active, onExit, gridRef }) => {
               loop needs playlist set to the same id. */}
           <iframe
             className="arkanoid-reward-video"
-            src={`https://www.youtube-nocookie.com/embed/${WIN_VIDEO_ID}?autoplay=1&loop=1&playlist=${WIN_VIDEO_ID}&rel=0&playsinline=1&start=${WIN_VIDEO_START}`}
+            src={`https://www.youtube-nocookie.com/embed/${WIN_VIDEO_ID}?autoplay=1&loop=1&playlist=${WIN_VIDEO_ID}&rel=0&playsinline=1`}
             title="If by Rudyard Kipling, read by Michael Caine"
             allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
             allowFullScreen
