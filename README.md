@@ -22,6 +22,7 @@ The hidden game on **[horacioparisotto.com](https://www.horacioparisotto.com/)**
 |---|---|
 | [`src/ArkanoidGame.jsx`](src/ArkanoidGame.jsx) | The game: physics, 50 power-ups and characters, drawing, end screens |
 | [`src/arkanoid.css`](src/arkanoid.css) | Overlay, HUD and end-screen styles |
+| [`public/fonts/`](public/fonts) | Cinzel Decorative, the win screen font (SIL OFL, license included) |
 | [`api/github-contributions.js`](api/github-contributions.js) | The serverless function behind the graph |
 
 All the characters are original pixel drawings made on the canvas, with no image files.

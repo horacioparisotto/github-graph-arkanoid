@@ -104,34 +104,40 @@
   text-align: center;
 }
 
-/* Pinball marquee: the disco colors run through the letters, under a warm glow. */
+/* Win screen lettering: Cinzel Decorative (OFL, license next to the file), in gold with a glint that crosses it.
+   The file is only fetched when someone wins. */
+@font-face {
+  font-family: 'Cinzel Decorative';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url('/fonts/cinzel-decorative-900.woff2') format('woff2');
+}
+
 .arkanoid-reward-headline {
-  font-size: clamp(20px, 3.4vw, 30px);
-  font-weight: 800;
-  letter-spacing: 0.03em;
-  line-height: 1.2;
+  font-family: 'Cinzel Decorative', Georgia, serif;
+  font-size: clamp(19px, 3.4vw, 33px);
+  font-weight: 900;
+  line-height: 1.45;
   text-transform: uppercase;
-  background: linear-gradient(90deg, #FF4D9D, #FFD33D, #39D353, #3FB8FF, #B072FF, #FF4D9D) 0 0 / 200% 100%;
+  background: linear-gradient(100deg, #8a5a12 0, #f6d365 30%, #fffbe6 45%, #f6d365 60%, #8a5a12 100%) 0 0 / 220% 100%;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  filter: drop-shadow(0 0 7px rgba(255, 211, 61, 0.75));
-  animation: arkanoid-marquee 2.4s linear infinite, arkanoid-marquee-glow 1.2s ease-in-out infinite alternate;
+  filter: drop-shadow(0 0 9px rgba(246, 211, 101, 0.6));
+  animation: arkanoid-glint 3s linear infinite;
 }
 
 .arkanoid-reward-subhead {
+  font-family: 'Cinzel Decorative', Georgia, serif;
   color: #FFD33D;
-  font-size: 15px;
-  font-weight: 600;
+  font-size: 16px;
+  font-weight: 900;
   text-shadow: 0 0 10px rgba(255, 211, 61, 0.6);
 }
 
-@keyframes arkanoid-marquee {
-  to { background-position: 200% 0; }
-}
-
-@keyframes arkanoid-marquee-glow {
-  to { filter: drop-shadow(0 0 14px rgba(255, 77, 157, 0.9)); }
+@keyframes arkanoid-glint {
+  to { background-position: -220% 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
